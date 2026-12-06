@@ -1,32 +1,32 @@
 class Gbk < Formula
   desc "GitBaron CLI — wire up Claude Code with GitBaron intelligence"
   homepage "https://gitbaron.ai"
-  version "0.7.33"
+  version "0.7.34"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://dl.gitbaron.ai/gbk/v0.7.33/gbk_darwin_amd64"
-      sha256 "f3c04e5190e48c66e5c7a15b0a7cb1e5901a9664d2616a4835a51dea56e24313"
+      url "https://dl.gitbaron.ai/gbk/v0.7.34/gbk_darwin_amd64"
+      sha256 "847a3f58986ad7ccd07a01f1d4858ca36278ffe22c90118373fe26517e0e0664"
     end
     on_arm do
-      url "https://dl.gitbaron.ai/gbk/v0.7.33/gbk_darwin_arm64"
-      sha256 "49c9b6f5cb972f0cfae793b396dea1965b49839fe6b10ef099e913f00ba08ad9"
+      url "https://dl.gitbaron.ai/gbk/v0.7.34/gbk_darwin_arm64"
+      sha256 "a6ec74b22329ec64adcb88101b70e58b19ee8e6122608f743bfe212781eb165e"
       resource "gbk-applellm" do
-        url "https://dl.gitbaron.ai/gbk/v0.7.33/gbk-applellm_darwin_arm64"
-        sha256 "903a94191823c298f6bf71cdd47d9656eceae574dc192d15942b856550d8af2f"
+        url "https://dl.gitbaron.ai/gbk/v0.7.34/gbk-applellm_darwin_arm64"
+        sha256 "90ad05b7b4f0ed38efbfde0218c7c7bbb4fb1c01bd145dd9d44cb08a9de7bcf4"
       end
     end
   end
 
   on_linux do
     on_intel do
-      url "https://dl.gitbaron.ai/gbk/v0.7.33/gbk_linux_amd64"
-      sha256 "1843821faaecca9c7e19f38fc8c12f8721f3c540a920a25f680c93e16e547015"
+      url "https://dl.gitbaron.ai/gbk/v0.7.34/gbk_linux_amd64"
+      sha256 "8699f1224ac6b2b7771edd405fb33e19feebf65fc6949b7ac2e87a26e6250074"
     end
     on_arm do
-      url "https://dl.gitbaron.ai/gbk/v0.7.33/gbk_linux_arm64"
-      sha256 "44cfb969a672eb6631546c91d11f9428853b553c30f52153bb1d4d8b291f1086"
+      url "https://dl.gitbaron.ai/gbk/v0.7.34/gbk_linux_arm64"
+      sha256 "7c69264d6503029e10dc6f3497949749ebb370cfb37a722cfd13df1aed9ae6bb"
     end
   end
 
